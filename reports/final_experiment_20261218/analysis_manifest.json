@@ -1,0 +1,12 @@
+{
+  "status": "EXPLORATORY_ANALYSIS_COMPLETED",
+  "split": "Feature Validation",
+  "common_contexts": 1009,
+  "decision_fingerprint": "626b639fbe9860e711b8abf2fc680dfbf134a2445a98775864d0770addaf4a2a",
+  "baseline_sha256": "fc520aa0f7ec14d29b4c0146db9db0eb40366ab3f5761d1c6a4640aeff06af5f",
+  "context_sha256": "bccfd35d362c6c8f400e3bd5d074fa6a10a3c1ae85e35dac695ea34a1e2efc17",
+  "conditions": 468,
+  "confirmatory_analysis": false,
+  "new_gpu_inference": false,
+  "note": "Post-hoc descriptive analysis. No strength reselection. Not independent holdout confirmation."
+}

@@ -1,0 +1,9 @@
+source,horizon,information_condition,n,alpha_information_bonus,alpha_identifiable,sigma_decision_noise_scale,sigma_identifiable,first_label_bias,optimizer_success
+Minitaur,1,Equal Information,256,,False,13.700342036166134,True,1.6126858272578566,True
+Minitaur,1,Unequal Information,256,0.6311554294571625,True,15.722402472399393,True,-0.12148918495510973,True
+Minitaur,6,Equal Information,256,,False,15.047451896371713,True,0.2239593259968413,True
+Minitaur,6,Unequal Information,256,5.734242102811738,True,19.574167108248233,True,-2.7016687931800374,True
+Human,1,Equal Information,256,,False,13.420241024018706,True,3.536440996291704,True
+Human,1,Unequal Information,256,0.861536203442605,True,14.50118232724597,True,-1.6837830294498346,True
+Human,6,Equal Information,256,,False,19.99273421002548,True,-1.69267042814408,True
+Human,6,Unequal Information,256,10.333159046409527,True,28.467356757895445,True,-5.812644260861516,True

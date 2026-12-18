@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETED",
+  "date": "2026-12-18",
+  "source_commit": "0009f9391da3a8e69bbd2f23087686e0525aef36",
+  "model": "marcelbinz/Llama-3.1-Minitaur-8B",
+  "model_revision": "7e784a8933931f4e8a6954aa0d8dae5f5b0b764d",
+  "layer": 12,
+  "sae_input_dim": 4096,
+  "sae_dictionary_size": 1024,
+  "sae_top_k": 64,
+  "steering_mode": "clamp_floor",
+  "strength_reference": "max",
+  "strengths": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "validation_planned_contexts": 1024,
+  "validation_common_contexts": 1009,
+  "validation_numerical_exclusions": 15,
+  "final_baseline_contexts": 1024,
+  "final_confirmatory_steering": "NOT_TESTED_NO_VALIDATED_STRENGTH",
+  "selected_strengths": {
+    "directed_negative": null,
+    "directed_positive": null,
+    "random_negative": null,
+    "random_positive": null
+  },
+  "decision_fingerprint": "626b639fbe9860e711b8abf2fc680dfbf134a2445a98775864d0770addaf4a2a",
+  "final_report_fingerprint": "c62e9c1741e5d99fc46eb5cb94549339b1afca873fb7f8dedba586cc4ff6202c",
+  "exploratory_cognitive_analysis": true
+}
